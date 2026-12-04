@@ -2,8 +2,7 @@
 
 ![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FHA-SEUNG-JEONG&label=&icon=github&color=%23ffee05&message=&style=flat&tz=UTC)
 
-- I regularly write articles on [https://haseungdev.hashnode.dev/](https://haseungdev.hashnode.dev/)
-- I'm currently studying React-Native
+- [블로그](https://haseungdev.hashnode.dev/](https://haseungdev.hashnode.dev/) 에 트러블슈팅 및 공부한 내용들을 기록하고 있습니다.
 
 <div align= "center">
     <img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=180&text=Hello!%20I'm%20Jeong%20Ha%20Seung&animation=&fontColor=000000&fontSize=40" />
