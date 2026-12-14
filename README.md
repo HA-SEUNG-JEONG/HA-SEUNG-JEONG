@@ -5,10 +5,8 @@
 - AI를 사용하면서 AI가 내놓는 답변을 그대로 받아들이는 것보다 궁금하거나 의문점이 드는 부분에 대해 계속해서 질문을 던지는 습관을 이어오고 있습니다.
 
 <div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=180&text=Hello!%20I'm%20Jeong%20Ha%20Seung&animation=&fontColor=000000&fontSize=40" />
     </div>
     <div align= "center"> 
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;">  </h2>  
     <div style="font-weight: 700; font-size: 15px; text-align: center; color: #282d33;">  </div> 
     </div>
     <div align= "center">
@@ -33,6 +31,7 @@
 ### Connectors - IT 커리어 플랫폼(2026.11 ~ 진행 중)
 
 주요 작업
+----
 **클로드 코드 스킬 공유**
 - 프론트 작업 시 API 연동 등을 진행할 때 프롬프트를 감지하여 백엔드 계약을 확인하도록 설정
 - 추정 금지 규칙 설정
