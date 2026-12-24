@@ -1,0 +1,46 @@
+![Badge](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FHA-SEUNG-JEONG&label=&icon=github&color=%23ffee05&message=&style=flat&tz=UTC)
+
+## 🧑‍💻 About Me
+- [블로그](https://haseungdev.hashnode.dev/)에 트러블슈팅 및 공부한 내용들을 기록하고 있습니다.
+- AI를 사용하면서 AI가 내놓는 답변을 그대로 받아들이는 것보다 궁금하거나 의문점이 드는 부분에 대해 계속해서 질문을 던지는 습관을 이어오고 있습니다.
+
+<div align= "center">
+    </div>
+    <div align= "center"> 
+    <div style="font-weight: 700; font-size: 15px; text-align: center; color: #282d33;">  </div> 
+    </div>
+    <div align= "center">
+    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Tech Stacks </h2> <br> 
+    <div style="margin: 0 auto; text-align: center;" align= "center"> <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=React&logoColor=white">
+        <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
+<img src="https://img.shields.io/badge/React%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+          </div>
+    </div>
+    <div align= "center">
+    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
+    <div align= "center"> <a href=mailto:gktmd653@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:gktmd653@gmail.com"> </a>
+          </div>  <br> 
+    <div align= "center">  </div> 
+    </div>
+
+## 🚀 Projects
+### Connectors - IT 커리어 플랫폼(2026.11 ~ 진행 중)
+
+주요 작업
+----
+**클로드 코드 스킬 공유**
+- 프론트 작업 시 API 연동 등을 진행할 때 프롬프트를 감지하여 백엔드 계약을 확인하도록 설정
+- 추정 금지 규칙 설정
+
+<h3 align="left">Recent Posts</h3>
+
+- [코드제로투원 프로젝트 회고](https://haseungdev.hashnode.dev/codezerotoone-retrospective)
+- [input에서 숫자만 입력받도록 하기](https://haseungdev.hashnode.dev/input-number-validation-frontend-debugging)
+
+- [tailwind-merge에서 클래스네임은 어떻게 제어되는가?](https://haseungdev.hashnode.dev/tailwind-merge)
+- [Tooltip에서 asChild란](https://haseungdev.hashnode.dev/tooltip-aschild)
+
